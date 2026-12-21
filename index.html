@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohamed Elserougy portfolio</title>
+<meta name="claude:search" content="A one-page digital marketing and content creation portfolio. It shows eight brand projects covering market research, buyer personas, content ideas, reels, a content strategy and a full campaign, each with a space for a link to the live work. Clean editorial layout with project cards, a skills overview, education and contact details. Also known as a marketing CV or case study portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: left-aligned editorial hero with photo, a skills band, then a filterable grid of case-study cards, each with a link slot. */
+:root{
+  --bg:#F4F9FD; --surface:#FFFFFF; --ink:#3A2A20; --muted:#6B5748; --line:#D9E7F2;
+  --accent:#7A4B2E; --accent-ink:#FFFFFF; --accent-soft:#DCEBF7; --warm:#6FB1DD;
+  --display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --body:'Figtree','Segoe UI',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1C1510; --surface:#291F18; --ink:#F6EEE7; --muted:#C6B5A7; --line:#3F3126;
+  --accent:#D9A982; --accent-ink:#2A1A0F; --accent-soft:#25384A; --warm:#8FC1E3; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --bg:#1C1510; --surface:#291F18; --ink:#F6EEE7; --muted:#C6B5A7; --line:#3F3126;
+  --accent:#D9A982; --accent-ink:#2A1A0F; --accent-soft:#25384A; --warm:#8FC1E3; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px var(--body);padding:11px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;background:transparent;cursor:pointer}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-1px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.nav b{font-family:var(--display);font-size:18px}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav a{text-decoration:none;color:var(--muted)}
+.nav a:hover{color:var(--ink)}
+@media (max-width:640px){.nav ul{display:none}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <b>Mohamed Elserougy</b>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:6px 12px;border-radius:999px;margin-bottom:20px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:19px;color:var(--muted);max-width:56ch;margin:22px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.photo{justify-self:end;width:100%;max-width:340px;aspect-ratio:4/5;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px -24px rgba(58,42,32,.45)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:44px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.stat b{display:block;font:800 34px/1 var(--display);font-variant-numeric:tabular-nums}
+.stat span{font-size:14px;color:var(--muted)}
+@media (max-width:820px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .photo{justify-self:start;max-width:240px;order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag"><i></i>Open to part-time content creator roles</div>
+      <h1>Digital marketer who builds <span>content that sells.</span></h1>
+      <p class="lead">I trained in digital marketing, and through my diploma course I completed projects covering content strategy, buyer personas, reels and a full campaign for seven brands. I'm looking for a part-time role alongside my engineering studies.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See the work</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="photo"><img src="img/me.jpg" alt="Portrait of Mohamed Elserougy in a black suit" width="640" height="803"></div>
+  </div>
+  <div class="wrap">
+    <div class="stats" style="grid-column:1/-1">
+      <div class="stat"><b>8</b><span>course projects from my diploma</span></div>
+      <div class="stat"><b>7</b><span>brands across food, fashion, education and workspace</span></div>
+      <div class="stat"><b>5</b><span>reels created for brands</span></div>
+      <div class="stat"><b>2026</b><span>Digital Marketing Diploma</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:56px 0}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);font-weight:700}
+.sec-head p{color:var(--muted);max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{font:600 14px var(--body);padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.cover{position:relative;aspect-ratio:16/9;background:var(--line);overflow:hidden}
+.cover img.c{width:100%;height:100%;object-fit:cover}
+.cover .ct{position:absolute;top:10px;right:10px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:rgba(58,42,32,.85);color:#fff}
+.cover .lg{position:absolute;left:12px;bottom:-22px;width:52px;height:52px;border-radius:50%;border:3px solid var(--surface);object-fit:cover;background:#fff}
+.body{padding:34px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.kind{font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:24px;font-weight:700}
+.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:15.5px}
+.card li{margin:3px 0}
+.sk{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.sk span{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.slot{border-top:1px dashed var(--line);margin:6px -20px -20px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 60%,var(--surface))}
+.slot label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.slot .row{display:flex;gap:8px}
+.slot input{flex:1;min-width:0;font:15px var(--body);padding:10px 12px;border-radius:10px;border:1.5px dashed var(--muted);background:var(--surface);color:var(--ink)}
+.slot input::placeholder{color:var(--muted)}
+.slot button.save{font:600 14px var(--body);padding:10px 14px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.slot .live{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.slot .live a{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font-weight:600;font-size:15px;padding:11px 16px;border-radius:12px;background:var(--accent);color:var(--accent-ink);text-decoration:none}
+.slot .live a:hover{filter:brightness(1.08)}
+.slot .live button{font:500 13px var(--body);background:none;border:0;color:var(--muted);cursor:pointer;text-decoration:underline}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;color:var(--muted);font-size:14px}
+.tools button{font:600 14px var(--body);padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+</style>
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Selected projects</h2>
+      <p><b>All projects below are assignments from my Digital Marketing Diploma. They are not paid client work.</b> Each card shows what I produced and which skills it proves. Use the button on each card to open the work.</p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.band{background:var(--surface);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.skills-core{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.core{border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--bg)}
+.core b{font:700 20px var(--display);display:block}
+.core span{font-size:14.5px;color:var(--muted)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.list li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.list li:last-child{border:0}
+.list i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--warm);margin-top:10px}
+h3.sub{font-size:20px;margin-bottom:14px}
+.soft{display:flex;flex-wrap:wrap;gap:8px}
+.soft span{font-size:14.5px;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.sw{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.sw div{padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-weight:600;font-size:15px}
+.sw small{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+@media (max-width:820px){.two{grid-template-columns:1fr}.skills-core{grid-template-columns:1fr 1fr}}
+</style>
+<section class="sec band" id="skills">
+  <div class="wrap">
+    <div class="sec-head"><h2>What I do well</h2></div>
+    <div class="two">
+      <div>
+        <h3 class="sub">Core skills</h3>
+        <div class="skills-core">
+          <div class="core"><b>Content creation</b><span>Ideas built around a goal: awareness, sales or engagement.</span></div>
+          <div class="core"><b>Reel making</b><span>Scripted and styled reels.</span></div>
+          <div class="core"><b>UGC content</b><span>Creator-style content made for brands.</span></div>
+          <div class="core"><b>Social media strategy</b><span>Strategy, content plan and campaign in one flow.</span></div>
+        </div>
+        <h3 class="sub" style="margin-top:28px">Software I use</h3>
+        <div class="sw">
+          <div>CapCut<small>Main tool</small></div>
+          <div>Canva<small>Main tool</small></div>
+          <div>PowerPoint<small>Basic knowledge</small></div>
+          <div>Excel<small>Basic knowledge</small></div>
+        </div>
+      </div>
+      <div>
+        <h3 class="sub">Personal strengths</h3>
+        <div class="soft">
+          <span>Communication</span><span>Builds connections easily</span><span>Problem solving</span><span>Time management</span><span>Learns and adapts quickly</span><span>Empathy</span><span>Creativity</span>
+        </div>
+        <h3 class="sub" style="margin-top:28px">Why this matters for a hire</h3>
+        <ul class="list">
+          <li><i></i><span>I have seen first-hand why a business needs a marketing plan, because my own food business could not turn attention into sales. That is why I start every project with the audience and the goal.</span></li>
+          <li><i></i><span>I work from the brief: audience first, then content ideas matched to awareness, sales and engagement.</span></li>
+          <li><i></i><span>I can balance work with my engineering studies and manage my own time.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.edu{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.edu small{font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);font-size:12.5px}
+.edu h3{font-size:21px;margin:6px 0 10px}
+.edu p,.edu li{color:var(--muted);font-size:15.5px}
+.edu ul{padding-left:18px;margin:0}
+.story{margin-top:36px;display:grid;gap:0;max-width:760px;border-left:3px solid var(--accent);padding-left:22px}
+.story div{padding:8px 0}
+.story b{font-family:var(--display);font-size:17px}
+.story p{color:var(--muted);font-size:16px}
+@media (max-width:820px){.timeline{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="background">
+  <div class="wrap">
+    <div class="sec-head"><h2>Education and story</h2></div>
+    <div class="timeline">
+      <div class="edu"><small>Now</small><h3>German University in Cairo</h3><p>First year of an engineering degree.</p></div>
+      <div class="edu"><small>2026</small><h3>Digital Marketing Diploma</h3><p>Course led by Adham Hossam. Content, content strategy, reels and practical assignments.</p></div>
+      <div class="edu"><small>Schooling</small><h3>2014 to 2025</h3>
+        <ul><li>Kuwait English School, 2014 to 2020</li><li>Hayah International Academy, 2020 to 2024</li><li>Egypt British International School, 2024 to 2025</li></ul></div>
+    </div>
+    <div class="story">
+      <div><b>Where it started.</b><p>A year ago I started a food business from home and quickly learned that a good product alone doesn't sell. Without a marketing plan, I couldn't turn attention into orders.</p></div>
+      <div><b>The diploma that changed my direction.</b><p>That pushed me to take a digital marketing course with Adham Hossam, and I became hooked on how brands make people want to buy.</p></div>
+      <div><b>Now I want to work in it.</b><p>I learned content, strategy and reels through the many practical assignments in the course, and I decided to build a career in digital marketing.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--ink);color:var(--bg);padding:64px 0}
+.contact h2{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:18ch}
+.contact p{color:color-mix(in srgb,var(--bg) 70%,transparent);margin:14px 0 26px;max-width:52ch}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px}
+.contact .btn{border-color:var(--bg);color:var(--bg)}
+.contact .btn.primary{background:var(--warm);border-color:var(--warm);color:#13283A}
+</style>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Let's talk about your content.</h2>
+    <p>Looking for a part-time content creator or digital marketing assistant? I would like to hear about the role.</p>
+    <div class="row">
+      <a class="btn primary" href="mailto:mohamedserougy00@gmail.com">mohamedserougy00@gmail.com</a>
+      <a class="btn" href="tel:+201270090153">012 7009 0153</a>
+    </div>
+  </div>
+</section>
+
+<script>
+const PROJECTS=[
+ {id:'caizo',n:'Caizo',kind:'Market research',cat:'Strategy',img:'p1',logo:'caizo',
+  pts:['Analysed the 7Ps for a food business','Defined the main target audience','Built a SWOT analysis for the brand','Compared two main competitors'],
+  sk:['Market research','7Ps','SWOT','Competitor analysis']},
+ {id:'vasko',n:'Vasko Coffee',kind:'Content creation',cat:'Content',img:'p2',logo:'vasko',
+  pts:['Identified four buyer personas for a coffee brand','Analysed one specific target audience in depth','Created content ideas for awareness, sales and engagement'],
+  sk:['Buyer personas','Audience analysis','Content ideas']},
+ {id:'oto',n:'OTO English Courses',kind:'Content creation',cat:'Content',img:'p3',logo:'oto',
+  pts:['Identified four buyer personas for an English course','Analysed one specific target audience','Created content ideas for awareness, sales and engagement'],
+  sk:['Buyer personas','Education marketing','Content ideas']},
+ {id:'three',n:'3 Industries',kind:'Content creation',cat:'Content',img:'p4',logo:null,
+  pts:['Created three content ideas with specific objectives','Used three different content formats for each industry'],
+  sk:['Objective-led content','Range across industries']},
+ {id:'rollzeit',n:'RollZeit',kind:'Reel making and content',cat:'Reels',img:'p5',logo:'rollzeit',
+  pts:['Made a scripted reel and a styling reel','Brand sells cinnamon rolls and coffee','Used two different reel-making approaches'],
+  sk:['Reel making','Scripting','Editing']},
+ {id:'shutny',n:'Shutny',kind:'Content creation',cat:'Content',img:'p6',logo:'shutny',
+  pts:['Created six pieces of content for a modest fashion brand'],
+  sk:['Fashion content','Brand tone']},
+ {id:'shaghaf',n:'Shaghaf Co-working Space',kind:'Full marketing campaign',cat:'Campaign',img:'p7',logo:'shaghaf',
+  pts:['Built a complete campaign for a co-working brand','Delivered 2 graphic designs, 2 carousels and 3 reels','Used a different production approach for each reel'],
+  sk:['Campaign','Graphic design','Carousels','Reels']},
+ {id:'bnb',n:'BurgerInBox (BNB)',kind:'Content strategy',cat:'Strategy',img:'p8',logo:'bnb',
+  pts:['Wrote a full content strategy','Built a content plan','Designed a campaign for the brand'],
+  sk:['Content strategy','Content plan','Campaign']}
+];
+const CATS=['All','Strategy','Content','Reels','Campaign'];
+const LINKS={
+ caizo:'https://canva.link/hpba8sut8mbi7r3',
+ vasko:'https://canva.link/94pha0coz6471tv',
+ oto:'https://canva.link/4k8zjwa378w6omb',
+ three:'https://canva.link/2p961bppipn1930',
+ rollzeit:'https://canva.link/at5isrjtuzulpuj',
+ shutny:'https://canva.link/5zfjpcnv5pmdqwm',
+ shaghaf:'https://canva.link/fywiyow7tov8o8f',
+ bnb:'https://canva.link/wjunm0z6icnwh0v'
+};
+let filter='All';
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function slot(p){
+  return `<div class="slot"><div class="live"><a href="${esc(LINKS[p.id])}" target="_blank" rel="noopener">View live work &rarr;</a></div></div>`;
+}
+function render(){
+  document.getElementById('chips').innerHTML=CATS.map(c=>`<button type="button" class="chip" aria-pressed="${c===filter}" data-cat="${c}">${c}</button>`).join('');
+  document.getElementById('grid').innerHTML=PROJECTS.filter(p=>filter==='All'||p.cat===filter).map(p=>`
+   <article class="card">
+     <div class="cover"><span class="ct">Course project</span><img class="c" src="img/${p.img}.jpg" alt="${esc(p.n)} project cover slide" loading="lazy">${p.logo?`<img class="lg" src="img/logo-${p.logo}.jpg" alt="${esc(p.n)} logo">`:''}</div>
+     <div class="body">
+       <div class="kind">${esc(p.kind)}</div>
+       <h3>${esc(p.n)}</h3>
+       <ul>${p.pts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+       <div class="sk">${p.sk.map(x=>`<span>${esc(x)}</span>`).join('')}</div>
+       ${slot(p)}
+     </div>
+   </article>`).join('');
+}
+document.addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(c){filter=c.dataset.cat;render()}});
+render();
+</script>
+</body>
+</html>
